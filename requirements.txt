@@ -1,0 +1,5 @@
+numpy
+sounddevice
+numba          ; optional but strongly recommended for real-time on the Pi
+gpiozero       ; Raspberry Pi only (controls)
+spidev         ; Raspberry Pi only (MCP3008 ADC over SPI)
